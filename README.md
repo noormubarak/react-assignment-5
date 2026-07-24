@@ -1,9 +1,8 @@
-````md
-# React useState Assignment
+React useState Assignment
 
 A beginner-friendly React.js application built with Vite that demonstrates how to use the **useState** hook for managing state in functional components. The project includes a Counter, a Show/Hide Paragraph feature, and a Theme Switcher to help understand dynamic UI updates in React.
 
-## Description
+Description
 
 This project introduces the React **useState** hook, one of the most important hooks used for managing state in functional components. It demonstrates how user interactions can update the application's interface without reloading the page.
 
@@ -91,7 +90,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/react-usestate-assignment.git
+git clone https://github.com/noormubarak/react-assignment-5.git
 ```
 
 Navigate to the project folder:
@@ -125,4 +124,4 @@ Each feature demonstrates how React's **useState** hook manages and updates comp
 ## Author
 
 Noor Mubarak
-````
+
